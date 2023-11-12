@@ -1,0 +1,1 @@
+The official GoKnights repository is https://github.com/popoway/goknights
