@@ -6,4 +6,5 @@ To help with translation, observe the following:
 * [lib/main.dart](https://github.com/popoway/goknights/blob/main/lib/main.dart)
 * [ios/Runner/Info.plist](https://github.com/popoway/goknights/blob/main/ios/Runner/Info.plist)
 * [android/app/src/main/res/xml/locales_config.xml](https://github.com/popoway/goknights/blob/main/android/app/src/main/res/xml/locales_config.xml)
-5. Create a PR
+5. Add the new language to Xcode project localization table: https://developer.apple.com/documentation/xcode/adding-support-for-languages-and-regions
+6. Create a PR
