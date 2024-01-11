@@ -1,3 +1,7 @@
+Translations: [English](#) [Español](https://github-com.translate.goog/popoway/goknights/wiki/Introducing-ChatKnights?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=wapp)
+[中文](https://github-com.translate.goog/popoway/goknights/wiki/Introducing-ChatKnights?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=en&_x_tr_pto=wapp)
+[हिंदी](https://github-com.translate.goog/popoway/goknights/wiki/Introducing-ChatKnights?_x_tr_sl=auto&_x_tr_tl=hi&_x_tr_hl=en&_x_tr_pto=wapp)
+[עִברִית](https://github-com.translate.goog/popoway/goknights/wiki/Introducing-ChatKnights?_x_tr_sl=auto&_x_tr_tl=iw&_x_tr_hl=en&_x_tr_pto=wapp)
 # Introducing ChatKnights
 
 <div align="center">
