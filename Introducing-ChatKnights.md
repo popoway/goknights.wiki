@@ -76,6 +76,10 @@ Ensuring the security and privacy of our users is a top priority for ChatKnights
 
 **A:** If you have any concerns regarding privacy or security, please use the "Send Feedback" button included in the app. We are committed to addressing any issues promptly to ensure the safe and secure use of ChatKnights.
 
+### Q: Who should I contact if I discover a security exploit in ChatKnights?
+
+**A:** To report a security vulnerability, please review the [Security Policy](https://github.com/popoway/goknights/blob/main/SECURITY.md).
+
 ---
 
 We hope this FAQ helps you understand and utilize ChatKnights effectively. Happy chatting!
